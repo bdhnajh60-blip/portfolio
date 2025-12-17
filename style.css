@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", serif;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 100%;
+    min-height: 110vh;
+    background: linear-gradient(45deg,#22046b,#e14e42);
+    color: #fff;
+    position: relative;
+}
+
+nav{
+    padding: 20px 80px;
+    text-align: right;
+}
+
+nav ul li{
+    list-style: none;
+    display: inline-block;
+    margin-left: 60px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 14px;
+}
+
+.row{
+    width: 80%;
+    min-height: 85vh;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.col{
+    margin: 20px 0;
+    flex-basis: 50%;
+    min-width: 300px;
+}
+
+.text-box{
+    max-width: 400px;
+    margin-top: 100px;
+}
+
+.text-box h5{
+    color: #e7c82f;
+    font-size: 25px;
+}
+
+.text-box h1{
+    font-size: 50px;
+    font-weight: 100;
+    line-height: 65px;
+}
+
+.gallery-box{
+    max-width: 300px;
+    position: absolute;
+    right: 150px;
+    bottom: 120px;
+}
+
+.gallery-box img{
+    width: 100%;
+    border: 10px solid rgba(255,255,255,0.2);
+}
+
+.gallery-box ul{
+    position: absolute;
+    right: -90px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.gallery-box ul li{
+    list-style: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 0 30px;
+    margin-bottom: 30px;
+    cursor: pointer;
+}
+
+.gallery-box ul li:hover{
+    color: #e7c82f;
+}
